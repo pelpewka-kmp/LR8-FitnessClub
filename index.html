@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitLife — Фітнес-клуб</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+            color: #333;
+        }
+        header {
+            background: #263b32;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        nav {
+            background: #3d5b4b;
+            padding: 12px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 12px;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        .banner {
+            background: #dce9df;
+            text-align: center;
+            padding: 45px 20px;
+        }
+        .banner h1 {
+            color: #263b32;
+            margin-top: 0;
+        }
+        main {
+            max-width: 1000px;
+            margin: 25px auto;
+            padding: 0 20px;
+        }
+        section {
+            background: white;
+            padding: 22px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+        }
+        h2 {
+            color: #315642;
+            margin-top: 0;
+        }
+        .cards {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+        .card {
+            background: #edf3ee;
+            padding: 15px;
+            border-radius: 6px;
+            flex: 1;
+            min-width: 200px;
+        }
+        footer {
+            background: #263b32;
+            color: white;
+            text-align: center;
+            padding: 18px;
+        }
+        @media (max-width: 600px) {
+            nav a {
+                display: inline-block;
+                margin: 5px 8px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>FitLife</h1>
+        <p>Фітнес-клуб для активного життя</p>
+    </header>
+
+    <nav>
+        <a href="#about">Про клуб</a>
+        <a href="#services">Послуги</a>
+        <a href="#schedule">Розклад</a>
+        <a href="#advantages">Переваги</a>
+    </nav>
+
+    <div class="banner">
+        <h1>Почни змінювати себе сьогодні!</h1>
+        <p>Тренуйся, розвивайся та досягай своїх цілей разом із FitLife.</p>
+    </div>
+
+    <main>
+        <section id="about">
+            <h2>Про фітнес-клуб</h2>
+            <p>FitLife — сучасний фітнес-клуб, створений для людей, які прагнуть підтримувати здоров'я, покращувати фізичну форму та вести активний спосіб життя. У клубі є все необхідне для комфортних тренувань.</p>
+        </section>
+
+        <section id="services">
+            <h2>Наші послуги</h2>
+            <div class="cards">
+                <div class="card">
+                    <h3>Тренажерний зал</h3>
+                    <p>Силові та кардіотренування на сучасному обладнанні.</p>
+                </div>
+                <div class="card">
+                    <h3>Групові заняття</h3>
+                    <p>Фітнес, розтяжка та функціональні тренування.</p>
+                </div>
+                <div class="card">
+                    <h3>Персональні тренування</h3>
+                    <p>Індивідуальні заняття з тренером відповідно до ваших цілей.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="schedule">
+            <h2>Розклад роботи</h2>
+            <p>Понеділок – п'ятниця: 08:00–22:00</p>
+            <p>Субота – неділя: 09:00–20:00</p>
+        </section>
+
+        <section id="advantages">
+            <h2>Наші переваги</h2>
+            <ul>
+                <li>Сучасне спортивне обладнання.</li>
+                <li>Досвідчені тренери.</li>
+                <li>Зручний графік роботи.</li>
+                <li>Комфортна атмосфера для тренувань.</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>FitLife — твій шлях до здорового способу життя</p>
+        <p>Демиденко Андрій | Група КМП-23-3/9</p>
+    </footer>
+
+</body>
+</html>
